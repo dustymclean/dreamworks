@@ -1,5 +1,7 @@
 # Mellow Pixie & Sleepy — Volume One
 
+**New style revision (3 of 50):** [View the three redesigned Quiet Collection coloring pages](style-revision/) or [print the preview PDF](style-revision/Quiet-Collection-Style-Preview-Print.pdf). The 50-page collection below is the previous edition and remains intact.
+
 [Print the complete 53-page PDF](Mellow-Pixie-and-Sleepy-Volume-1.pdf) · [Read the continuing love story](read-aloud-story.md) · [Browser print edition](print-book.html) · [Illustrated chapter collection](chapters.md)
 
 All 50 drawings are separate, US Letter, black-and-white vector pages with their stories underneath. The established chapter sequence is preserved, including the remembered moments, future dreams and design concepts.

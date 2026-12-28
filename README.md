@@ -2,9 +2,18 @@
 
 ## Mellow Pixie & Sleepy — An Enchanted Love Story
 
+### New Quiet Collection illustration style
+
+[View the three redesigned coloring pages (001, 004 and 006)](love-story/style-revision/) · [Printable style preview (PDF)](love-story/style-revision/Quiet-Collection-Style-Preview-Print.pdf)
+
+The three preview drawings use the original Quiet Collection's fine contours, botanical frames, and midcentury interiors. The rest of the 50-page collection below is the previous edition, not yet redrawn in this style.
+
+[<img src="love-story/style-revision/001-the-wave-across-the-wires.png" width="220" alt="Drawing 001, Quiet Collection style">](love-story/style-revision/001-the-wave-across-the-wires.png) [<img src="love-story/style-revision/004-the-meeting-beneath-the-moon.png" width="220" alt="Drawing 004, Quiet Collection style">](love-story/style-revision/004-the-meeting-beneath-the-moon.png) [<img src="love-story/style-revision/006-the-great-domestic-takeover.png" width="220" alt="Drawing 006, Quiet Collection style">](love-story/style-revision/006-the-great-domestic-takeover.png)
+
+
 An original illustrated coloring-book collection by **Dusty Lyn Jackson-McLean**, bringing the little moments of a Mississippi love story to paper.
 
-**Volume One: 50 distinct coloring pages + the continuing read-aloud love story.** Drawings 001–050 each contain the two established mascot designs and their own little story beneath the graphic. Black outlines, wide coloring spaces, and US Letter page size.
+**Previous Volume One edition: 50 distinct coloring pages + the continuing read-aloud love story.** Drawings 001–050 each contain the two established mascot designs and their own little story beneath the graphic. Black outlines, wide coloring spaces, and US Letter page size.
 
 - [Download or print Volume One (PDF, 50 drawings + 3 story pages)](love-story/Mellow-Pixie-and-Sleepy-Volume-1.pdf)
 - [Read all 50 illustrated chapters](love-story/chapters.md)
