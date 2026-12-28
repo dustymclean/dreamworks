@@ -1,0 +1,507 @@
+{
+  "version": 1,
+  "policy": "Only owner-approved art enters the public gallery. All outputs are local candidates. Keep the four supplied images unchanged. The scene direction is illustrative, not new evidence of an event; no invented dates, places or behaviors.",
+  "model": "flux2-klein-4b",
+  "chapters": [
+    {
+      "number": "001",
+      "title": "The Wave Across the Wires",
+      "slug": "001-the-wave-across-the-wires",
+      "date_heading": "001 — January 13, 2025 — The Wave Across the Wires",
+      "story": "On a winter night, Sleepy sent a little waving sticker to a Pixie he had never met. Naturally, she waved goodbye. He asked how she was doing anyway. And so a tiny thread of light stretched between two separate worlds.",
+      "status": "approved-user-supplied",
+      "ref_mode": "mascot",
+      "scene": "Keep locked original drawing exactly unchanged."
+    },
+    {
+      "number": "002",
+      "title": "The Inspector and the Pixie",
+      "slug": "002-the-inspector-and-the-pixie",
+      "date_heading": "002 — January 13–14, 2025 — The Inspector and the Pixie",
+      "story": "Sleepy was checking his work when Pixie asked which inspection sticker belonged to him. If anything broke, she wanted to know exactly whom to blame! He explained that the stickers were color-coded, and their teasing found its own little language.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Split-screen conversation at night: Sleepy as the leafy mascot in a workshop with simple small inspection stickers and clipboard, Pixie at her laptop grinning teasingly; speech bubbles with tiny checkmark stickers, no lettering."
+    },
+    {
+      "number": "003",
+      "title": "A Name for the Stranger",
+      "slug": "003-a-name-for-the-stranger",
+      "date_heading": "003 — January 14, 2025 — A Name for the Stranger",
+      "story": "After midnight, curiosity got the better of Mellow Pixie. Who was this sleepy stranger? He told her his name was Hunter, and they kept talking beneath the very same January sky.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Two laptop-lit rooms with the established characters discovering each other's names; a crescent moon through the windows, friendly curious eyes, an unlettered message bubble containing a heart and name-card motif."
+    },
+    {
+      "number": "004",
+      "title": "The Meeting Beneath the Moon",
+      "slug": "004-the-meeting-beneath-the-moon",
+      "date_heading": "004 — January 2025 — The Meeting Beneath the Moon",
+      "story": "Dusty remembers their first meeting in a hotel parking lot at about two in the morning. It wasn't a castle or a ballroom, just an ordinary place beneath the moon that became part of their extraordinary little story.",
+      "status": "approved-user-supplied",
+      "ref_mode": "mascot",
+      "scene": "Preserve supplied magnolia hotel meeting artwork."
+    },
+    {
+      "number": "005",
+      "title": "A Visitor Who Never Quite Left",
+      "slug": "005-a-visitor-who-never-quite-left",
+      "date_heading": "005 — The Third Date — A Visitor Who Never Quite Left",
+      "story": "By their third date, Pixie recalls, she had practically moved in. Her bags, projects and countless ideas began to find a place alongside Sleepy's things. His little world was becoming their little world.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Pixie walks through an ordinary home door with a tote bag, laptop and craft supplies; Sleepy smiles in welcome beside his chair, cozy open interior and keys."
+    },
+    {
+      "number": "006",
+      "title": "The Great Domestic Takeover",
+      "slug": "006-the-great-domestic-takeover",
+      "date_heading": "006 — The Great Domestic Takeover",
+      "story": "Pixie arrived with her laptop, craft supplies and endless projects. Somehow, even Sleepy's recliner became their recliner. There was simply nowhere else she would rather be than right beside him.",
+      "status": "approved-user-supplied",
+      "ref_mode": "mascot",
+      "scene": "Preserve supplied Great Domestic Takeover artwork."
+    },
+    {
+      "number": "007",
+      "title": "The Night Owl and the Sleepy Man",
+      "slug": "007-the-night-owl-and-the-sleepy-man",
+      "date_heading": "007 — The Night Owl and the Sleepy Man",
+      "story": "One of them had a thousand things to make, and the other had a magnificent talent for falling asleep. While Sleepy rested, Pixie worked beneath her little lamp, happy to have him close.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Pixie drawing at a laptop and little art desk at night beside sleeping Sleepy; soft lamp, open book, moon outside a window, blanket and clock face with no numerals."
+    },
+    {
+      "number": "008",
+      "title": "The Chair for Two",
+      "slug": "008-the-chair-for-two",
+      "date_heading": "008 — December 27, 2026 — The Chair for Two",
+      "story": "They dreamed up a marvelous chair: wide enough for both of them, with room for Pixie's laptop and crafts and Sleepy's blanket. It was a design for their future, made especially for two.",
+      "status": "approved-user-supplied",
+      "ref_mode": "mascot",
+      "scene": "Preserve supplied shared dream chair artwork."
+    },
+    {
+      "number": "009",
+      "title": "The Desk That Swings Away",
+      "slug": "009-the-desk-that-swings-away",
+      "date_heading": "009 — December 27, 2026 — The Desk That Swings Away",
+      "story": "Pixie imagined a little table that could swing right out of the way. When her work was done, the laptop could disappear and there would be nothing between her and Sleepy.",
+      "status": "pending-review",
+      "ref_mode": "chair",
+      "scene": "Detailed dream-chair design scene with shared continuous cushion and fully opened swing-away wooden desk on brass pivot, Pixie demonstrating its movement beside Sleepy, laptop and lamp, visible uninterrupted footrest, no center divider. Show the idea, not a completed purchase."
+    },
+    {
+      "number": "010",
+      "title": "Not a Single Rhinestone Lost",
+      "slug": "010-not-a-single-rhinestone-lost",
+      "date_heading": "010 — December 27, 2026 — Not a Single Rhinestone Lost",
+      "story": "There was one rule for their dream chair: not a single rhinestone could ever fall into the cracks. Every pencil, little gem and glittering idea deserved a safe place to land.",
+      "status": "pending-review",
+      "ref_mode": "chair",
+      "scene": "Close cozy design vignette of the wide shared recliner seat with no gap, a shallow secure lidded rhinestone tray, little pencils, beads and coloring book, Pixie showing the no-crack design to Sleepy; dreamy botanical border."
+    },
+    {
+      "number": "011",
+      "title": "A Mississippi-Made Dream",
+      "slug": "011-a-mississippi-made-dream",
+      "date_heading": "011 — December 27, 2026 — A Mississippi-Made Dream",
+      "story": "They imagined a Mississippi-made chair with soft upholstery, lovely wooden details and room for two. A prototype was only a possibility, but the dream had already begun taking shape on paper.",
+      "status": "pending-review",
+      "ref_mode": "chair",
+      "scene": "Dream furniture design studio: Pixie and Sleepy studying a pencil sketch of their broad one-piece sofa recliner, upholstery fabric samples, hardwood details, two swing-out trays, coordinated lamps; prototype plans rather than actual product."
+    },
+    {
+      "number": "012",
+      "title": "A Future Sunroom",
+      "slug": "012-a-future-sunroom",
+      "date_heading": "012 — A Future Sunroom",
+      "story": "Someday, Pixie dreamed, they might have a sunroom beside the woods, with windows full of light and a garden outside. Sleepy could rest while she made beautiful things, all in the same little corner of the world.",
+      "status": "pending-review",
+      "ref_mode": "chair",
+      "scene": "Imagined light-filled Mississippi sunroom with tall sash windows, woodland and flowers outside; shared uninterrupted oversized recliner, two lamps and work trays, Pixie creating and Sleepy relaxing. Clearly a future dream."
+    },
+    {
+      "number": "013",
+      "title": "The 3 AM Dreamers",
+      "slug": "013-the-3-am-dreamers",
+      "date_heading": "013 — The 3 AM Dreamers",
+      "story": "In the quiet hours, under the moon and a single lamp, Mellow Pixie and Sleepy's little world could be gentle and still. There would be time for a page, a few sparkles, or simply a moment together.",
+      "status": "pending-review",
+      "ref_mode": "chair",
+      "scene": "Moonlit room with two companions on the shared recliner, tiny craft pieces safely in tray and laptop resting on pivot desk; window stars, a single lamp, calm night contours."
+    },
+    {
+      "number": "014",
+      "title": "The 3 PM Dreamers",
+      "slug": "014-the-3-pm-dreamers",
+      "date_heading": "014 — The 3 PM Dreamers",
+      "story": "Afternoon sunlight made even the ordinary things beautiful: a shared home, a favorite chair, a project on the table and someone nearby. That was the quiet sort of magic Pixie loved.",
+      "status": "pending-review",
+      "ref_mode": "chair",
+      "scene": "Afternoon sunroom with daylight, comfortable chair for two, plant, craft project, mug and half finished coloring page; Sleepy nearby, Pixie enjoying the quiet."
+    },
+    {
+      "number": "015",
+      "title": "The Next Page",
+      "slug": "015-the-next-page",
+      "date_heading": "015 — The Next Page",
+      "story": "The next page was not yet written. There were memories still to remember, questions still to ask, and dreams still to draw. Their story would keep growing, one honest little moment at a time.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Open oversized storybook with blank next page and pen, two companions leaning toward it, gentle sparkles and a doorway looking out into the future; symbolic, not a specific memory."
+    },
+    {
+      "number": "016",
+      "title": "Our Little Cabin in Mississippi",
+      "slug": "016-our-little-cabin-in-mississippi",
+      "date_heading": "016 — December 27, 2026 — Our Little Cabin in Mississippi",
+      "story": "One December day in their modest Mississippi cabin, Pixie and Sleepy spent time talking, tidying and enjoying each other's company. Her laptop was on the desk, and their little home was something they treasured.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Modest one-bedroom Mississippi cabin interior with practical wooden furnishings; couple tidying together, laptop on wooden desk, simple porch visible through window."
+    },
+    {
+      "number": "017",
+      "title": "The Tallest Man in the Room",
+      "slug": "017-the-tallest-man-in-the-room",
+      "date_heading": "017 — October 28, 2025 — The Tallest Man in the Room",
+      "story": "Pixie was proud of her exceptionally tall Sleepy. At six feet seven inches, Hunter was quite the sight beside his five-foot-two Pixie, and she delighted in telling people about him.",
+      "status": "pending-review",
+      "ref_mode": "human",
+      "scene": "Real human cartoon couple using the photo proportions, 6-foot-7 Hunter with beard and cap and 5-foot-2 Dusty with warm smile; full-length playful standing height contrast and hand-holding, simple garden border."
+    },
+    {
+      "number": "018",
+      "title": "One Roof, Two Lives",
+      "slug": "018-one-roof-two-lives",
+      "date_heading": "018 — Throughout 2026 — One Roof, Two Lives",
+      "story": "Over time, two lives came to share one roof. There were familiar footsteps, places for their things and little routines that belonged to them both. The exact day was less important than the home they were making.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Two coats on wall hooks, two pairs of shoes, two mugs and laptops in a modest shared little home; couple nestled on couch after a day, showing their routines, gentle composition."
+    },
+    {
+      "number": "019",
+      "title": "The Maker and the Machine Man",
+      "slug": "019-the-maker-and-the-machine-man",
+      "date_heading": "019 — June 12, 2026 — The Maker and the Machine Man",
+      "story": "Pixie understood computers and creative machines, and Sleepy understood the practical world of tools and CNC machinery. Her ideas and his experience made a wonderful little team.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Pixie with laptop and Cricut-style maker machine at one side of workbench; Sleepy at CNC control panel on other, sharing a concept drawing. Safe non-operating workshop setting with no fabricated achievement."
+    },
+    {
+      "number": "020",
+      "title": "A Workshop of Their Own",
+      "slug": "020-a-workshop-of-their-own",
+      "date_heading": "020 — June 12, 2026 — A Workshop of Their Own",
+      "story": "They dreamed of a workshop filled with tools, clever machines and creative possibilities. Perhaps one day, there would be a special place where all their ideas could become something real.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Their imagined workshop with wide workbench, organized tools, craft storage, computer and CNC machine visible at back; couple pointing at plans in dream scene."
+    },
+    {
+      "number": "021",
+      "title": "Pixie and Sleepy on Camera",
+      "slug": "021-pixie-and-sleepy-on-camera",
+      "date_heading": "021 — September 7, 2026 — Pixie and Sleepy on Camera",
+      "story": "Pixie and Sleepy became creative partners, too. Their names appeared together on a video project, another little reminder that making things was part of the life they shared. Dusty also remembers her tripod light and filming bong-review videos; these real creative moments belong in their shared story, even though the exact dates still need to be established.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Behind the scenes of an adult product-review video: Dusty at tabletop with glass bong displayed as merchandise, a real adjustable tripod light and camera, laptop nearby; no consumption or usage instructions. Sleepy is optional as a nearby companion without depicting a specific unverified action."
+    },
+    {
+      "number": "022",
+      "title": "We Can Fix That",
+      "slug": "022-we-can-fix-that",
+      "date_heading": "022 — September 8, 2026 — We Can Fix That",
+      "story": "When Pixie looked at a home that needed a bit of work, she saw possibility. Sleepy knew his way around construction, and together they could imagine how a little unfinished place might become something lovely.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Couple looking at an unfinished home, holding home-improvement sketches, ladder and tool case laid down, empty room, open window; possibility rather than completed renovation."
+    },
+    {
+      "number": "023",
+      "title": "Somewhere Out in the Country",
+      "slug": "023-somewhere-out-in-the-country",
+      "date_heading": "023 — September 8, 2026 — Somewhere Out in the Country",
+      "story": "Pixie wanted a place in the country, with room to breathe and a bit of privacy. The dream was not yet a house they owned, but it was a sweet picture of what home could someday become.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Dream of rural Mississippi: rolling field, garden, country lane, little accessible cabin concept and wooded horizon; pair pointing toward possibility, not existing property."
+    },
+    {
+      "number": "024",
+      "title": "A Little Gulf Coast Getaway",
+      "slug": "024-a-little-gulf-coast-getaway",
+      "date_heading": "024 — September 25–26, 2026 — A Little Gulf Coast Getaway",
+      "story": "On a little Gulf Coast trip, Pixie and Sleepy enjoyed the comfort of a family-friendly place to stay. It was another ordinary journey that earned a little corner in their story.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Cozy Gulf Coast hotel entry and luggage, coastal palms and water glimpsed through a window, two characters traveling together; no invented hotel name."
+    },
+    {
+      "number": "025",
+      "title": "The Pool Behind the Door",
+      "slug": "025-the-pool-behind-the-door",
+      "date_heading": "025 — September 25–26, 2026 — The Pool Behind the Door",
+      "story": "Pixie was delighted to discover how spacious the hotel's indoor pool was. Such a small surprise made their getaway feel a little more wonderful.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Spacious indoor hotel pool with broad water ripples, deck chairs and tall windows; couple delighted at poolside, no need to invent swim activity."
+    },
+    {
+      "number": "026",
+      "title": "A Slow Morning Away",
+      "slug": "026-a-slow-morning-away",
+      "date_heading": "026 — September 25–26, 2026 — A Slow Morning Away",
+      "story": "One of the things Pixie appreciated about traveling together was the convenience of breakfast waiting nearby. Little comforts could make a family trip so much easier.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Simple hotel breakfast table, two cups, pancakes and fruit, window with coastal palms; pair enjoying a slow morning, not claiming specific menu."
+    },
+    {
+      "number": "027",
+      "title": "The Trip That Became a Story",
+      "slug": "027-the-trip-that-became-a-story",
+      "date_heading": "027 — September 25–26, 2026 — The Trip That Became a Story",
+      "story": "Pixie liked their Gulf Coast stay so much that she made a little video about it. The experience became another story she could tell, because sharing beautiful things came naturally to her.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Pixie filming a small trip recap with a phone, suitcase and camera, Sleepy close by, coastal hotel surroundings and ocean horizon as symbolic details."
+    },
+    {
+      "number": "028",
+      "title": "Sunday Together in Pictures",
+      "slug": "028-sunday-together-in-pictures",
+      "date_heading": "028 — October 11, 2026 — Sunday Together in Pictures",
+      "story": "One October Sunday, Pixie and Sleepy took photographs together. Five of those photographs became treasured reminders of the two of them being themselves, side by side.",
+      "status": "pending-review",
+      "ref_mode": "human",
+      "scene": "Human cartoon couple from supplied real photos, standing in garden with matching floral clothes, relaxed hand-on-chest pose, tripod or camera at edge as photo-making motif; no invented specific location."
+    },
+    {
+      "number": "029",
+      "title": "We Match Because He Knows",
+      "slug": "029-we-match-because-he-knows",
+      "date_heading": "029 — October 16, 2026 — We Match Because He Knows",
+      "story": "Sleepy knew dressing beautifully together made Pixie happy. Before long, they had matching outfits and matching shirts. It was a small, delightful way of saying, without words, that they belonged together.",
+      "status": "pending-review",
+      "ref_mode": "human",
+      "scene": "Human cartoon couple in their actual matching cherry-print outfits beside pickup, affectionate hand-on-chest pose, broad colorable cherry motifs, natural height contrast; no identifiable graves or location."
+    },
+    {
+      "number": "030",
+      "title": "Five Foot Two and Six Foot Seven",
+      "slug": "030-five-foot-two-and-six-foot-seven",
+      "date_heading": "030 — October 16, 2026 — Five Foot Two and Six Foot Seven",
+      "story": "Five foot two and six foot seven: the difference made their pictures delightfully unmistakable. They could be silly, dress up and smile together, perfectly comfortable being themselves.",
+      "status": "pending-review",
+      "ref_mode": "human",
+      "scene": "Human couple's distinctive height difference from supplied photos; full-body standing side by side, playful warmth, matching clothes, tall bearded cap-wearing Hunter and shorter smiling Dusty."
+    },
+    {
+      "number": "031",
+      "title": "The Missing Models",
+      "slug": "031-the-missing-models",
+      "date_heading": "031 — October 16, 2026 — The Missing Models",
+      "story": "When Pixie saw a call for models, she imagined the two of them in a romantic little photoshoot. She offered their pictures, hoping for a lovely getaway. The opportunity was a hope, not a confirmed adventure.",
+      "status": "pending-review",
+      "ref_mode": "human",
+      "scene": "Dreamed romantic photoshoot setup with camera, appointment note and beautiful scenic backdrop as clouds of possibility; couple imagining it, no claim photoshoot occurred."
+    },
+    {
+      "number": "032",
+      "title": "The Roads We Dreamed Of",
+      "slug": "032-the-roads-we-dreamed-of",
+      "date_heading": "032 — October 18–27, 2026 — The Roads We Dreamed Of",
+      "story": "They dreamed of winding roads, cozy places to stay, photographs and little discoveries along the way. Their planned road trip was still a map of possibilities, waiting to become real.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Map spread on table, finger tracing winding road, small suitcase, car silhouette and scenery in a thought bubble; proposed adventure not completed trip."
+    },
+    {
+      "number": "033",
+      "title": "A Place Where Others Could Breathe",
+      "slug": "033-a-place-where-others-could-breathe",
+      "date_heading": "033 — November 20–21, 2026 — A Place Where Others Could Breathe",
+      "story": "They wanted others to know the peace of a little cabin, too. Their foundation plans imagined giving people in stressful roles a quiet place to rest. It was a dream rooted in the comfort they understood.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Imagined quiet cabin retreat, bench, trees, porch, welcoming pair with keys symbolizing the foundation plan; do not assert guests already stayed."
+    },
+    {
+      "number": "034",
+      "title": "Love Looks Like Showing Up",
+      "slug": "034-love-looks-like-showing-up",
+      "date_heading": "034 — Throughout 2026 — Love Looks Like Showing Up",
+      "story": "Love did not always look like a photograph or an adventure. Sometimes it looked like being there, listening carefully and showing up for each other through an ordinary difficult day.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Quiet compassionate domestic moment with two adults sitting close on couch, one offering a comforting mug or hand; gentle not medicalized, no fabricated exact illness event."
+    },
+    {
+      "number": "035",
+      "title": "The Mama Dog’s Dating Career",
+      "slug": "035-the-mama-dog-s-dating-career",
+      "date_heading": "035 — December 9, 2026 — The Mama Dog’s Dating Career",
+      "story": "Pixie joked about the mama dog's rather adventurous dating career, but what mattered was finding safe, loving homes for her little ones. Even the animals had stories of their own.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Mother dog resting with little puppies, couple beside them with a basket and blankets; warm safe-home theme, no unverified adoption claim."
+    },
+    {
+      "number": "036",
+      "title": "The Two-Person Team",
+      "slug": "036-the-two-person-team",
+      "date_heading": "036 — December 16, 2026 — The Two-Person Team",
+      "story": "Two people, countless ideas and a shared willingness to keep trying. Pixie's strengths and Sleepy's practical experience taught them how much could be done when they worked together.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Two-person team at shared worktable with plans, laptops, craft tools and orderly supplies; complementary teamwork, different poses from other workshop pages."
+    },
+    {
+      "number": "037",
+      "title": "A Fish Worth Keeping Forever",
+      "slug": "037-a-fish-worth-keeping-forever",
+      "date_heading": "037 — December 19, 2026 — A Fish Worth Keeping Forever",
+      "story": "Pixie wanted to make Sleepy something beautiful enough to keep forever. His favorite black crappie, along with other Mississippi freshwater fish, inspired an artwork made with affection.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Pixie showing Sleepy detailed fish artwork featuring black crappie, bluegill and channel catfish; frame or open sketchbook, lakeside plant border; homage to his favorite fish."
+    },
+    {
+      "number": "038",
+      "title": "A Chance for Someone Else",
+      "slug": "038-a-chance-for-someone-else",
+      "date_heading": "038 — December 20, 2026 — A Chance for Someone Else",
+      "story": "They dreamed of giving someone else a fair chance through a scholarship for Mississippi students. It was still a plan, but it was a little way of imagining how their work might help another person.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Scholarship idea as a symbolic open notebook with books, graduation cap and an unmarked envelope; pair looking thoughtfully at a plan, no claim award given."
+    },
+    {
+      "number": "039",
+      "title": "Through Hunter’s Lens",
+      "slug": "039-through-hunter-s-lens",
+      "date_heading": "039 — December 20–21, 2026 — Through Hunter’s Lens",
+      "story": "Sleepy loved photography, and Pixie loved helping him bring his ideas to life. Together, they worked on a way for more people to discover the beauty he could see through his lens.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Hunter behind a camera and Dusty helping with a laptop, tripod-mounted camera and adjustable studio light, photo backdrop; visual tribute to their photography collaboration."
+    },
+    {
+      "number": "040",
+      "title": "Pocket Tees for Christmas",
+      "slug": "040-pocket-tees-for-christmas",
+      "date_heading": "040 — December 24, 2026 — Pocket Tees for Christmas",
+      "story": "On Christmas Eve, Pixie was planning personalized shirts for the family, including pocket tees for Sleepy's photography work. Handmade little things were one of her favorite ways of showing love.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Christmas craft table with folded blank pocket tees, patterned vinyl and a craft cutting machine, tiny ornaments; couple nearby; no copyrighted logo lettering."
+    },
+    {
+      "number": "041",
+      "title": "The Kitchen With the Wooden Cabinets",
+      "slug": "041-the-kitchen-with-the-wooden-cabinets",
+      "date_heading": "041 — December 27, 2026 — The Kitchen With the Wooden Cabinets",
+      "story": "There were wooden cabinets, a window by the sink and a laptop on the wooden table. It was their modest little cabin, and its everyday details made it something no grand castle could replace.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Modest little cabin wooden cabinets, window above sink, laptop on wooden table, everyday utensils, two companions in the frame."
+    },
+    {
+      "number": "042",
+      "title": "The Little Christmas Tree by the Door",
+      "slug": "042-the-little-christmas-tree-by-the-door",
+      "date_heading": "042 — December 27, 2026 — The Little Christmas Tree by the Door",
+      "story": "A little evergreen tree stood beside the wooden door, with a coat nearby and a touch of Christmas overhead. Their cabin did not need to be extravagant to feel special.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Small decorated evergreen beside cabin's wooden door, coat hook and warm home interior, couple smiling nearby; distinct intimate composition."
+    },
+    {
+      "number": "043",
+      "title": "One Year Since the First Wave",
+      "slug": "043-one-year-since-the-first-wave",
+      "date_heading": "043 — January 13, 2026 — One Year Since the First Wave",
+      "story": "One year after the first little wave, a full circle around the sun had passed. There was no need to invent a celebration: the simple passage of time was beautiful enough.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "One-year symbolic calendar page with one hand-drawn heart and moon/sun ring around first-wave scene. No invented anniversary festivities."
+    },
+    {
+      "number": "044",
+      "title": "Chipotle Night at Our Little Cabin",
+      "slug": "044-chipotle-night-at-our-little-cabin",
+      "date_heading": "044 — December 28, 2026 — Chipotle Night at Our Little Cabin",
+      "story": "Sleepy was outside cooking on the little grill while Pixie opened avocados in the kitchen. Nearly two years after their first hello, they were making homemade Chipotle bowls together, in the place they called home.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Cabin split composition: Hunter on back porch at a small grill, Dusty cutting avocado in wooden-cabinet kitchen, homemade bowls with rice and vegetables on table; their everyday dinner together."
+    },
+    {
+      "number": "045",
+      "title": "Learning to Care for Each Other",
+      "slug": "045-learning-to-care-for-each-other",
+      "date_heading": "045 — September 2026 — Learning to Care for Each Other",
+      "story": "During 2026, Pixie and Sleepy learned new ways to care for each other through difficult days. Their adventures mattered, but so did quiet companionship and the little kindnesses that helped them carry on.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Quiet supportive adult couple with warm blankets, mugs and gentle hand-holding through a difficult period; no dramatic hospital detail or invented treatment."
+    },
+    {
+      "number": "046",
+      "title": "A Safe Place to Land",
+      "slug": "046-a-safe-place-to-land",
+      "date_heading": "046 — January 31, 2025 — A Safe Place to Land",
+      "story": "Only eighteen days after the first little wave, Pixie told Sleepy how much she wanted him to feel safe and comfortable. He reassured her and reminded her to take a breath. They were becoming a safe place for each other.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Two laptop/message windows with a peaceful shelter motif, kind reassuring expression, hearts linked by tiny stars; reference their January communication without fabricated quoted text."
+    },
+    {
+      "number": "047",
+      "title": "Missing You and Making Things",
+      "slug": "047-missing-you-and-making-things",
+      "date_heading": "047 — March 31, 2025 — Missing You and Making Things",
+      "story": "One March day, Pixie missed Sleepy and told him about her new application-development work. He cheered her on and checked that she had made it home. Their little messages carried both encouragement and care.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Pixie smiling at her application-development laptop and sending a message; Sleepy checking his phone and cheering her on, distant two-corner composition, no fabricated text."
+    },
+    {
+      "number": "048",
+      "title": "At the Movies Together",
+      "slug": "048-at-the-movies-together",
+      "date_heading": "048 — August 10, 2025 — At the Movies Together",
+      "story": "One August photograph captured Pixie and Sleepy smiling together in a movie theater. Among the upholstered seats and tall curtains, an ordinary summer evening became a lovely memory.",
+      "status": "pending-review",
+      "ref_mode": "human",
+      "scene": "Real human cartoon couple smiling together in cinema seating, recognizably based on references, sweeping theater curtain and popcorn container as optional symbolic prop; no unverified film title."
+    },
+    {
+      "number": "049",
+      "title": "Smiles Under the Lights",
+      "slug": "049-smiles-under-the-lights",
+      "date_heading": "049 — November 15, 2025 — Smiles Under the Lights",
+      "story": "One November night, Pixie and Sleepy smiled together beneath the bright stadium lights. A photograph of them sitting in the bleachers preserved another small, precious outing.",
+      "status": "pending-review",
+      "ref_mode": "human",
+      "scene": "Real human cartoon couple sitting together on stadium bleachers, tall Hunter wearing cap and beard, Dusty smiling, stadium lights and open night sky; no invented team or game result."
+    },
+    {
+      "number": "050",
+      "title": "Ohhhh My Baby",
+      "slug": "050-ohhhh-my-baby",
+      "date_heading": "050 — June 16, 2026 — Ohhhh My Baby",
+      "story": "One June day, Sleepy sent a few wonderfully simple words of affection, with a little heart beside them. Sometimes the sweetest pieces of a love story were the smallest ones.",
+      "status": "pending-review",
+      "ref_mode": "mascot",
+      "scene": "Pixie smiling at a phone with a simple outlined heart speech bubble, Sleepy in complementary framed vignette, night sky and clean botanical accents, not invented dialogue or message screenshot."
+    }
+  ]
+}
