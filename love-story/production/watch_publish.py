@@ -35,18 +35,21 @@ def publish_cycle():
     target.mkdir(exist_ok=True)
     changed=[]
     known=[]
+    # Only explicitly inspected, hash-matched files can leave the Mac.
+    reviewed_file=studio/"publication-review.json"
+    reviewed=json.loads(reviewed_file.read_text()) if reviewed_file.is_file() else {}
     portrait="00-dusty-and-hunter-floral-portrait.png"
     for name,c in [(portrait,None)]+[(p["slug"]+".png",p) for p in plan["chapters"] if p["status"]=="pending-review"]:
         p=source/name
         d=target/name
-        if valid(p):
+        if valid(p) and reviewed.get(name)==digest(p):
             if not d.is_file() or digest(p)!=digest(d):
                 shutil.copy2(p,d); changed.append(d)
         if d.is_file(): known.append((name,c))
     if not changed:return False
     rootpath=repo/"README.md"
     root=rootpath.read_text()
-    textview=["# DreamWorks — Illustration review","", "New local renders arrive here automatically. These are review candidates, not approved final artwork. Click any image to enlarge it. [Official book gallery](../../README.md).",""]
+    textview=["# DreamWorks — Illustration review","", "New local renders are published only after visual inspection. These are review candidates, not approved final artwork. Click any image to enlarge it. [Official book gallery](../../README.md).",""]
     if any(c is None for _,c in known):
         textview+=["## Dusty and Hunter — first human portrait",f'<a href="{portrait}"><img src="{portrait}" width="460" alt="Draft cartoon portrait of Dusty and Hunter"></a>',""]
     cards=[]
