@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "policy": "Only owner-approved art enters the public gallery. All outputs are local candidates. Keep the four supplied images unchanged. The scene direction is illustrative, not new evidence of an event; no invented dates, places or behaviors.",
+  "policy": "Four original owner-approved drawings are locked. New renders are candidates, not final; inspect scene accuracy and mascot identity before publishing. Never use a full-page scene as a mascot identity reference.",
   "model": "flux2-klein-4b",
   "chapters": [
     {
@@ -21,7 +21,7 @@
       "story": "Sleepy was checking his work when Pixie asked which inspection sticker belonged to him. If anything broke, she wanted to know exactly whom to blame! He explained that the stickers were color-coded, and their teasing found its own little language.",
       "status": "pending-review",
       "ref_mode": "mascot",
-      "scene": "Split-screen conversation at night: Sleepy as the leafy mascot in a workshop with simple small inspection stickers and clipboard, Pixie at her laptop grinning teasingly; speech bubbles with tiny checkmark stickers, no lettering."
+      "scene": "A new nighttime storybook composition with two distinct cozy spaces connected by a single curved communication ribbon. LEFT: adult elf Pixie sits at her own desk, smiling mischievously at her laptop. RIGHT: Sleepy, a complete leafy bud creature with a bud body, gloved hands and thin legs, stands at a workbench examining a simple large inspection sticker with a checkmark, holding a clipboard. Show 3 separate large sticker shapes beside the clipboard. They are communicating online, not meeting in person. No hotel, no cars, no extra persons. Each role is instantly legible."
     },
     {
       "number": "003",
@@ -31,7 +31,7 @@
       "story": "After midnight, curiosity got the better of Mellow Pixie. Who was this sleepy stranger? He told her his name was Hunter, and they kept talking beneath the very same January sky.",
       "status": "pending-review",
       "ref_mode": "mascot",
-      "scene": "Two laptop-lit rooms with the established characters discovering each other's names; a crescent moon through the windows, friendly curious eyes, an unlettered message bubble containing a heart and name-card motif."
+      "scene": "A completely new composition depicting an online chat after midnight before they meet in person. Two separate desk vignettes placed diagonally: upper left Pixie leans toward her computer with a curious smile; lower right Sleepy, a whole leafy bud creature, sits in his own room at his laptop and replies. A curved message ribbon connects the two screens; one large speech bubble with a simple contact-card and heart icon between them, suggesting he told her his name. Crescent moon seen through one window. Faces uncovered. No hotel, cars, handshake, or in-person meeting."
     },
     {
       "number": "004",
@@ -51,7 +51,7 @@
       "story": "By their third date, Pixie recalls, she had practically moved in. Her bags, projects and countless ideas began to find a place alongside Sleepy's things. His little world was becoming their little world.",
       "status": "pending-review",
       "ref_mode": "mascot",
-      "scene": "Pixie walks through an ordinary home door with a tote bag, laptop and craft supplies; Sleepy smiles in welcome beside his chair, cozy open interior and keys."
+      "scene": "A new cozy interior, THIRD DATE: a front door opens onto a small simple living room. Pixie arrives with an open roomy tote visibly containing a laptop, big art sketchbook, and several thick pencils; next to her is a second small craft bag. Sleepy welcomes her at the doorway with open gloved hands. Sleepy is a whole scalloped leafy bud body on thin cartoon limbs and lace-up sneakers; no shirt, no human torso or pants. His armchair is in the background with room nearby for her things. Warm smiles, clear readable action, simple large colorable objects. No hotel, cars, or handshake."
     },
     {
       "number": "006",
@@ -71,7 +71,7 @@
       "story": "One of them had a thousand things to make, and the other had a magnificent talent for falling asleep. While Sleepy rested, Pixie worked beneath her little lamp, happy to have him close.",
       "status": "pending-review",
       "ref_mode": "mascot",
-      "scene": "Pixie drawing at a laptop and little art desk at night beside sleeping Sleepy; soft lamp, open book, moon outside a window, blanket and clock face with no numerals."
+      "scene": "A distinct night-time indoor composition. Pixie is seated at a small desk actively working on a laptop under a simple bent-arm task lamp. Beside her Sleepy is visibly asleep, lying back in a plush recliner beneath a broad blanket, his eyes fully closed, relaxed sleepy expression, leafy bud body visible above the blanket. A simple crescent moon through a window. No one is standing, no hotel, no duplicated reference pose."
     },
     {
       "number": "008",
