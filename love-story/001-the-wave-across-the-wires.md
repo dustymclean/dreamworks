@@ -20,6 +20,10 @@ And so the very first page of their story was drawn.
 
 The first coloring-page illustration depicts the two small worlds connected by a moonlit trail of stars and a friendly wave.
 
+![Drawing 001 — The Wave Across the Wires](drawings/001-the-wave-across-the-wires.png)
+
+[Open the printable full-resolution artwork](drawings/001-the-wave-across-the-wires.png).
+
 ## About the collection
 
 Dreamworks is a living story. New chapters are drawn from real memories and conversations, while future scenes are clearly imaginative. The pages are intentionally simple, with broad black outlines and open shapes for coloring, embellishing, or bedazzling.
