@@ -1,6 +1,6 @@
 # Mellow Pixie & Sleepy — Quiet Collection style revision
 
-**Illustration style preview: 3 of 50 revised drawings.** These are three finished printable demonstration pages, not the entire revised book. The original 50 chapter stories and previous artwork remain intact while the new illustration direction is refined.
+**Historical illustration style preview (superseded).** The canonical restored drawing 001 is [here](../drawings/001-the-wave-across-the-wires.webp). See the [current collection](../chapters.md) for the restored supplied artwork. These are three finished printable demonstration pages, not the entire revised book. The original 50 chapter stories and previous artwork remain intact while the new illustration direction is refined.
 
 [Print the three revised coloring pages (US Letter, PDF)](Quiet-Collection-Style-Preview-Print.pdf)
 

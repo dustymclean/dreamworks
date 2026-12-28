@@ -18,11 +18,11 @@ There was no castle, no ballroom, no grand arrangement of fate. Just a quiet Jan
 
 And so the very first page of their story was drawn.
 
-The revised first coloring-page illustration depicts the two small worlds connected by a moonlit trail of stars and a friendly wave.
+The locked original first coloring-page illustration depicts the two small worlds connected by a moonlit trail of stars and a friendly wave.
 
-![Drawing 001 — The Wave Across the Wires](drawings/001-the-wave-across-the-wires.svg)
+![Drawing 001 — The Wave Across the Wires](drawings/001-the-wave-across-the-wires.webp)
 
-[Open the printable full-resolution artwork](drawings/001-the-wave-across-the-wires.svg).
+[Open the printable full-resolution artwork](drawings/001-the-wave-across-the-wires.webp).
 
 ## About the collection
 

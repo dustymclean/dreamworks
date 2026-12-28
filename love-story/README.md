@@ -1,21 +1,21 @@
 # Mellow Pixie & Sleepy — Volume One
 
-**New style revision (3 of 50):** [View the three redesigned Quiet Collection coloring pages](style-revision/) or [print the preview PDF](style-revision/Quiet-Collection-Style-Preview-Print.pdf). The 50-page collection below is the previous edition and remains intact.
+**Illustration status:** 4 supplied/restored illustrations (001, 004, 006 and 008); 46 previous-edition drawings awaiting redraw. All 50 story entries remain intact.
 
-[Print the complete 53-page PDF](Mellow-Pixie-and-Sleepy-Volume-1.pdf) · [Read the continuing love story](read-aloud-story.md) · [Browser print edition](print-book.html) · [Illustrated chapter collection](chapters.md)
+[Print the previous-edition 53-page PDF](Mellow-Pixie-and-Sleepy-Volume-1.pdf) · [Read the continuing love story](read-aloud-story.md) · [Browser print edition](print-book.html) · [Illustrated chapter collection](chapters.md)
 
-All 50 drawings are separate, US Letter, black-and-white vector pages with their stories underneath. The established chapter sequence is preserved, including the remembered moments, future dreams and design concepts.
+The collection contains 50 numbered black-and-white illustrations with the matching stories below. The restored artwork is supplied in WebP format; previous-edition illustrations remain SVG. The updated print PDF will follow the revised artwork. The established chapter sequence is preserved, including the remembered moments, future dreams and design concepts.
 
 | Drawing | Chapter | Little story |
 |---|---|---|
-| 001 | [The Wave Across the Wires](drawings/001-the-wave-across-the-wires.svg) | On a winter night, Sleepy sent a little waving sticker to a Pixie he had never met. Naturally, she waved goodbye. He asked how she was doing anyway. And so a tiny thread of light stretched between two separate worlds. |
+| 001 | [The Wave Across the Wires](drawings/001-the-wave-across-the-wires.webp) | On a winter night, Sleepy sent a little waving sticker to a Pixie he had never met. Naturally, she waved goodbye. He asked how she was doing anyway. And so a tiny thread of light stretched between two separate worlds. |
 | 002 | [The Inspector and the Pixie](drawings/002-the-inspector-and-the-pixie.svg) | Sleepy was checking his work when Pixie asked which inspection sticker belonged to him. If anything broke, she wanted to know exactly whom to blame! He explained that the stickers were color-coded, and their teasing found its own little language. |
 | 003 | [A Name for the Stranger](drawings/003-a-name-for-the-stranger.svg) | After midnight, curiosity got the better of Mellow Pixie. Who was this sleepy stranger? He told her his name was Hunter, and they kept talking beneath the very same January sky. |
-| 004 | [The Meeting Beneath the Moon](drawings/004-the-meeting-beneath-the-moon.svg) | Dusty remembers their first meeting in a hotel parking lot at about two in the morning. It wasn't a castle or a ballroom, just an ordinary place beneath the moon that became part of their extraordinary little story. |
+| 004 | [The Meeting Beneath the Moon](drawings/004-the-meeting-beneath-the-moon.webp) | Dusty remembers their first meeting in a hotel parking lot at about two in the morning. It wasn't a castle or a ballroom, just an ordinary place beneath the moon that became part of their extraordinary little story. |
 | 005 | [A Visitor Who Never Quite Left](drawings/005-a-visitor-who-never-quite-left.svg) | By their third date, Pixie recalls, she had practically moved in. Her bags, projects and countless ideas began to find a place alongside Sleepy's things. His little world was becoming their little world. |
-| 006 | [The Great Domestic Takeover](drawings/006-the-great-domestic-takeover.svg) | Pixie arrived with her laptop, craft supplies and endless projects. Somehow, even Sleepy's recliner became their recliner. There was simply nowhere else she would rather be than right beside him. |
+| 006 | [The Great Domestic Takeover](drawings/006-the-great-domestic-takeover.webp) | Pixie arrived with her laptop, craft supplies and endless projects. Somehow, even Sleepy's recliner became their recliner. There was simply nowhere else she would rather be than right beside him. |
 | 007 | [The Night Owl and the Sleepy Man](drawings/007-the-night-owl-and-the-sleepy-man.svg) | One of them had a thousand things to make, and the other had a magnificent talent for falling asleep. While Sleepy rested, Pixie worked beneath her little lamp, happy to have him close. |
-| 008 | [The Chair for Two](drawings/008-the-chair-for-two.svg) | They dreamed up a marvelous chair: wide enough for both of them, with room for Pixie's laptop and crafts and Sleepy's blanket. It was a design for their future, made especially for two. |
+| 008 | [The Chair for Two](drawings/008-the-chair-for-two.webp) | They dreamed up a marvelous chair: wide enough for both of them, with room for Pixie's laptop and crafts and Sleepy's blanket. It was a design for their future, made especially for two. |
 | 009 | [The Desk That Swings Away](drawings/009-the-desk-that-swings-away.svg) | Pixie imagined a little table that could swing right out of the way. When her work was done, the laptop could disappear and there would be nothing between her and Sleepy. |
 | 010 | [Not a Single Rhinestone Lost](drawings/010-not-a-single-rhinestone-lost.svg) | There was one rule for their dream chair: not a single rhinestone could ever fall into the cracks. Every pencil, little gem and glittering idea deserved a safe place to land. |
 | 011 | [A Mississippi-Made Dream](drawings/011-a-mississippi-made-dream.svg) | They imagined a Mississippi-made chair with soft upholstery, lovely wooden details and room for two. A prototype was only a possibility, but the dream had already begun taking shape on paper. |
@@ -58,3 +58,12 @@ All 50 drawings are separate, US Letter, black-and-white vector pages with their
 | 048 | [At the Movies Together](drawings/048-at-the-movies-together.svg) | One August photograph captured Pixie and Sleepy smiling together in a movie theater. Among the upholstered seats and tall curtains, an ordinary summer evening became a lovely memory. |
 | 049 | [Smiles Under the Lights](drawings/049-smiles-under-the-lights.svg) | One November night, Pixie and Sleepy smiled together beneath the bright stadium lights. A photograph of them sitting in the bleachers preserved another small, precious outing. |
 | 050 | [Ohhhh My Baby](drawings/050-ohhhh-my-baby.svg) | One June day, Sleepy sent a few wonderfully simple words of affection, with a little heart beside them. Sometimes the sweetest pieces of a love story were the smallest ones. |
+
+
+## Meet the real Mellow Pixie & Sleepy
+
+Behind these illustrated characters are Dusty Lyn McLean and William Hunter Porter, two people building a life together one ordinary, extraordinary day at a time.
+
+| Matching florals | Matching cherries |
+|---|---|
+| <img src="about-us/dusty-and-hunter-floral.webp" alt="Dusty and Hunter together in matching blue floral outfits" width="360"> | <img src="about-us/dusty-and-hunter-cherry.webp" alt="Dusty and Hunter together in matching cherry outfits beside their truck" width="360"> |

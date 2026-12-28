@@ -2,35 +2,27 @@
 
 ## Mellow Pixie & Sleepy — An Enchanted Love Story
 
-### New Quiet Collection illustration style
+An original illustrated love story by **Dusty Lyn Jackson-McLean** about Dusty and William Hunter Porter: from one unexpected little wave to the days they keep choosing each other.
 
-[View the three redesigned coloring pages (001, 004 and 006)](love-story/style-revision/) · [Printable style preview (PDF)](love-story/style-revision/Quiet-Collection-Style-Preview-Print.pdf)
+**Volume One · 50 little stories.** The illustration renewal has begun: drawings 001, 004, 006 and 008 are restored from Dusty’s supplied artwork. Drawing 001 is locked to the exact original. The remaining 46 illustrations are previous-edition work pending a full reference-matched redraw. The stories and numbering are unchanged.
 
-The three preview drawings use the original Quiet Collection's fine contours, botanical frames, and midcentury interiors. The rest of the 50-page collection below is the previous edition, not yet redrawn in this style.
-
-[<img src="love-story/style-revision/001-the-wave-across-the-wires.png" width="220" alt="Drawing 001, Quiet Collection style">](love-story/style-revision/001-the-wave-across-the-wires.png) [<img src="love-story/style-revision/004-the-meeting-beneath-the-moon.png" width="220" alt="Drawing 004, Quiet Collection style">](love-story/style-revision/004-the-meeting-beneath-the-moon.png) [<img src="love-story/style-revision/006-the-great-domestic-takeover.png" width="220" alt="Drawing 006, Quiet Collection style">](love-story/style-revision/006-the-great-domestic-takeover.png)
-
-
-An original illustrated coloring-book collection by **Dusty Lyn Jackson-McLean**, bringing the little moments of a Mississippi love story to paper.
-
-**Previous Volume One edition: 50 distinct coloring pages + the continuing read-aloud love story.** Drawings 001–050 each contain the two established mascot designs and their own little story beneath the graphic. Black outlines, wide coloring spaces, and US Letter page size.
-
-- [Download or print Volume One (PDF, 50 drawings + 3 story pages)](love-story/Mellow-Pixie-and-Sleepy-Volume-1.pdf)
 - [Read all 50 illustrated chapters](love-story/chapters.md)
 - [Read the continuing love story](love-story/read-aloud-story.md)
-- [Browse the 50 standalone SVG drawings](love-story/drawings/)
-- [Browser print edition](love-story/print-book.html) (download the repository ZIP and open this file locally).
+- [Browse drawings](love-story/drawings/)
+- [Browser print edition](love-story/print-book.html) (download the repository and open locally)
+- [Previous-edition PDF](love-story/Mellow-Pixie-and-Sleepy-Volume-1.pdf) (not the revised print edition)
+- [Artwork and dream chair references](love-story/references/)
 
 | Drawing | Little story | Artwork |
 |---|---|---|
-| 001 | The Wave Across the Wires | [<img src="love-story/drawings/001-the-wave-across-the-wires.svg" alt="The Wave Across the Wires" width="135">](love-story/drawings/001-the-wave-across-the-wires.svg) |
+| 001 | The Wave Across the Wires | [<img src="love-story/drawings/001-the-wave-across-the-wires.webp" alt="The Wave Across the Wires" width="135">](love-story/drawings/001-the-wave-across-the-wires.webp) |
 | 002 | The Inspector and the Pixie | [<img src="love-story/drawings/002-the-inspector-and-the-pixie.svg" alt="The Inspector and the Pixie" width="135">](love-story/drawings/002-the-inspector-and-the-pixie.svg) |
 | 003 | A Name for the Stranger | [<img src="love-story/drawings/003-a-name-for-the-stranger.svg" alt="A Name for the Stranger" width="135">](love-story/drawings/003-a-name-for-the-stranger.svg) |
-| 004 | The Meeting Beneath the Moon | [<img src="love-story/drawings/004-the-meeting-beneath-the-moon.svg" alt="The Meeting Beneath the Moon" width="135">](love-story/drawings/004-the-meeting-beneath-the-moon.svg) |
+| 004 | The Meeting Beneath the Moon | [<img src="love-story/drawings/004-the-meeting-beneath-the-moon.webp" alt="The Meeting Beneath the Moon" width="135">](love-story/drawings/004-the-meeting-beneath-the-moon.webp) |
 | 005 | A Visitor Who Never Quite Left | [<img src="love-story/drawings/005-a-visitor-who-never-quite-left.svg" alt="A Visitor Who Never Quite Left" width="135">](love-story/drawings/005-a-visitor-who-never-quite-left.svg) |
-| 006 | The Great Domestic Takeover | [<img src="love-story/drawings/006-the-great-domestic-takeover.svg" alt="The Great Domestic Takeover" width="135">](love-story/drawings/006-the-great-domestic-takeover.svg) |
+| 006 | The Great Domestic Takeover | [<img src="love-story/drawings/006-the-great-domestic-takeover.webp" alt="The Great Domestic Takeover" width="135">](love-story/drawings/006-the-great-domestic-takeover.webp) |
 | 007 | The Night Owl and the Sleepy Man | [<img src="love-story/drawings/007-the-night-owl-and-the-sleepy-man.svg" alt="The Night Owl and the Sleepy Man" width="135">](love-story/drawings/007-the-night-owl-and-the-sleepy-man.svg) |
-| 008 | The Chair for Two | [<img src="love-story/drawings/008-the-chair-for-two.svg" alt="The Chair for Two" width="135">](love-story/drawings/008-the-chair-for-two.svg) |
+| 008 | The Chair for Two | [<img src="love-story/drawings/008-the-chair-for-two.webp" alt="The Chair for Two" width="135">](love-story/drawings/008-the-chair-for-two.webp) |
 | 009 | The Desk That Swings Away | [<img src="love-story/drawings/009-the-desk-that-swings-away.svg" alt="The Desk That Swings Away" width="135">](love-story/drawings/009-the-desk-that-swings-away.svg) |
 | 010 | Not a Single Rhinestone Lost | [<img src="love-story/drawings/010-not-a-single-rhinestone-lost.svg" alt="Not a Single Rhinestone Lost" width="135">](love-story/drawings/010-not-a-single-rhinestone-lost.svg) |
 | 011 | A Mississippi-Made Dream | [<img src="love-story/drawings/011-a-mississippi-made-dream.svg" alt="A Mississippi-Made Dream" width="135">](love-story/drawings/011-a-mississippi-made-dream.svg) |
@@ -75,3 +67,12 @@ An original illustrated coloring-book collection by **Dusty Lyn Jackson-McLean**
 | 050 | Ohhhh My Baby | [<img src="love-story/drawings/050-ohhhh-my-baby.svg" alt="Ohhhh My Baby" width="135">](love-story/drawings/050-ohhhh-my-baby.svg) |
 
 The art consists of simplified original vector interpretations based on the supplied character references; the source image files themselves are not republished. Storybook settings and poses are symbolic, and dreamed projects are not presented as completed events. The original historical Drawing 001 is [archived here](love-story/archive/001-the-wave-across-the-wires-original.png).
+
+
+## Meet the real Mellow Pixie & Sleepy
+
+Behind these illustrated characters are Dusty Lyn McLean and William Hunter Porter, two people building a life together one ordinary, extraordinary day at a time.
+
+| Matching florals | Matching cherries |
+|---|---|
+| <img src="love-story/about-us/dusty-and-hunter-floral.webp" alt="Dusty and Hunter together in matching blue floral outfits" width="360"> | <img src="love-story/about-us/dusty-and-hunter-cherry.webp" alt="Dusty and Hunter together in matching cherry outfits beside their truck" width="360"> |
