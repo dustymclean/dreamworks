@@ -22,7 +22,7 @@ out.mkdir(exist_ok=True)
 pr=studio/"private-references"
 plan=json.loads((project/"production"/"render-plan.json").read_text())
 approved=[c for c in plan["chapters"] if c["status"]=="approved-user-supplied"]
-assert len(approved)==4
+assert len(approved)==4 # original locked artwork only
 portrait=out/"00-dusty-and-hunter-floral-portrait.png"
 if not portrait.is_file():
     raise SystemExit("Portrait must render first; no batch launched.")
@@ -30,9 +30,9 @@ with Image.open(portrait) as im: im.verify()
 locked={p["number"]:project/"drawings"/(p["slug"]+".webp") for p in approved}
 assert all(p.is_file() for p in locked.values())
 common=("Illustration for an original adult coloring-book love story. One single US-letter portrait page, elegant smooth black hand-inked outlines on pure white, "
-"clean wide fully enclosed regions for easy coloring and rhinestone embellishment, controlled moderate detail, no grayscale, no wash, no dense black fill, "
-"no text, no letters, no captions, no watermark, no panel gutters. Match style of the supplied black-and-white reference, but create a distinct new composition not a copy. "
-"Use actual scene-specific objects, expressive characters and warm gestures, inviting midcentury Mississippi heritage, occasional magnolia blossoms or four-point sparkles where natural. "
+"large clean fully enclosed areas for easy coloring and rhinestone bedazzling, thick smooth bold outer contours and medium-weight interior lines; use big simple petals, broad leaves, generous garment panels, very few hair sections, large separate decorative shapes, intentionally open white spaces; eliminate fine textures, tiny florals, stippling, wrinkles, tiny enclosed compartments, hatching, gray, shadow, wash, dense black fills, "
+"no text, no letters, no captions, no watermark, no panel gutters. Match the clean line weight and large colorable shapes of the locked original drawing 001, with the adult mascot likeness from the other references. Create a distinct new composition, not a copy. "
+"Use actual scene-specific objects, expressive characters and warm gestures, inviting midcentury Mississippi heritage, occasional five-to-seven broad-petaled magnolias, minimal foliage and large four-point sparkles where natural, never a crowded micro-detailed border. Aim for most colorable regions to accept a small craft rhinestone without crossing a line. "
 "Keep the important figures and objects inside a modest white margin. The illustration is symbolic if the chapter describes a dream. ")
 mascot=("Two recurring adult storybook mascots: Mellow Pixie exactly matches the approved line-art reference with short bob, side-swept bangs, pointed elf ears with hoop earrings, adult eyes and smile, "
 "collared blouse and casual trousers, never a child. Sleepy is the same anthropomorphic leafy flower-bud mascot, scalloped organic bud shape, relaxed half-lidded eyes, broad toothy smile, "
@@ -47,7 +47,7 @@ log=studio/"logs"/"render-status.jsonl"
 log.parent.mkdir(exist_ok=True)
 for c in plan["chapters"]:
     num=c["number"]
-    if c["status"]=="approved-user-supplied" or (wanted and num not in wanted): continue
+    if c["status"].startswith("approved") or (wanted and num not in wanted): continue
     dest=out/(c["slug"]+".png")
     if dest.is_file():
         try:
@@ -67,7 +67,7 @@ for c in plan["chapters"]:
         ref=[locked["008"],project/"references"/"dreamworks-nest-double-recliner.webp",locked["006"]]
         prompt=common+mascot+chair+c["scene"]
     else:
-        ref=[locked["004"],locked["006"]]
+        ref=[locked["004"],locked["006"],locked["001"]]
         prompt=common+mascot+c["scene"]
     started=time.time()
     record={"number":num,"title":c["title"],"status":"rendering"}

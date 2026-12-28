@@ -1,23 +1,25 @@
-# Local production workflow
+# DreamWorks — local illustration production
 
-The public GitHub book contains only author-approved illustration assets. This script creates candidate PNGs outside the Git repository on the author's Mac. It never replaces the four supplied originals or publishes results.
+- Original four approved images are locked.
+- 46 scene plans: [render-plan.json](render-plan.json).
+- Initial portrait and all subsequent images are LOCAL REVIEW CANDIDATES, not auto-approved.
+- Apple Silicon MLX, FLUX.2 Klein 4B Q8 via MFLUX. Source: [model card](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B).
+- Raw character references and raw text evidence are held outside the public clone.
 
-## Studio
-- Apple Silicon M5 with 24GB unified memory.
-- Local engine: MFLUX with MLX; FLUX.2 Klein 4B Q8 (Apache 2.0 weights). FLUX 3 Image Klein is a newer option only after its model license is accepted and eligibility confirmed.
-- Local project clone: ~/dreamworks-coloring-studio/project
-- Private references: ~/dreamworks-coloring-studio/private-references
-- Candidate PNGs: ~/dreamworks-coloring-studio/review-candidates
-- Status logs: ~/dreamworks-coloring-studio/logs
+## Start or resume drawing (only when the existing job is stopped)
 
-The first portrait based on the real photos is drawn before the 46-page batch. All output is a candidate, not a claim of quality or approval. Review human likeness, mascot identity, scene accuracy, coloring line quality, anatomy and composition. Approve each individually.
-
-After at least 12–20 consistent and approved scene illustrations, consider training a small LoRA with the base model in a separate training directory. Before that, conditioning on approved images is faster and respects them more faithfully; this is not weight training.
-
-## Run the batch
 ```bash
 cd ~/dreamworks-coloring-studio
 caffeinate -i .venv/bin/python project/love-story/production/render_candidates.py --studio "$PWD"
 ```
 
-To render one chapter: append `--only 002`. An existing, verified output is skipped. To regenerate a specific candidate, move it to a private review archive first. If memory pressure occurs, try 6-bit quantization and smaller resolution as needed.
+The script verifies existing outputs and does not overwrite approved images. To redo a candidate, move the existing PNG to a local review archive and use `--only 002`, for example. The current prompt explicitly prioritizes large enclosed colorable regions, thick contours, no hatching or gray fills, and generous gaps for rhinestones.
+
+## Approve and automatically publish one or more reviewed drawings
+
+```bash
+cd ~/dreamworks-coloring-studio
+.venv/bin/python project/love-story/production/approve_and_publish.py 002
+```
+
+The above command is an explicit author approval. It adds only the named candidate to the current two-column gallery (full-size click + story link), chapter, index, print HTML and manifest; then commits and pushes to the correct GitHub repository. Multiple IDs can be passed after review. Requires a clean local clone and your existing GitHub credentials. It refuses to overwrite approved images.
