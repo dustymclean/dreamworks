@@ -18,14 +18,16 @@ There was no castle, no ballroom, no grand arrangement of fate. Just a quiet Jan
 
 And so the very first page of their story was drawn.
 
-The first coloring-page illustration depicts the two small worlds connected by a moonlit trail of stars and a friendly wave.
+The revised first coloring-page illustration, using the established mascots, depicts the two small worlds connected by a moonlit trail of stars and a friendly wave.
 
-![Drawing 001 — The Wave Across the Wires](drawings/001-the-wave-across-the-wires.png)
+![Drawing 001 — The Wave Across the Wires](drawings/001-the-wave-across-the-wires.svg)
 
-[Open the printable full-resolution artwork](drawings/001-the-wave-across-the-wires.png).
+[Open the printable full-resolution artwork](drawings/001-the-wave-across-the-wires.svg).
 
 ## About the collection
 
 Dreamworks is a living story. New chapters are drawn from real memories and conversations, while future scenes are clearly imaginative. The pages are intentionally simple, with broad black outlines and open shapes for coloring, embellishing, or bedazzling.
 
 Created by Dusty Lyn Jackson-McLean. All original story and illustration concepts are part of Dreamworks.
+
+The earlier concept illustration remains available in the [archive](archive/001-the-wave-across-the-wires-original.png).
