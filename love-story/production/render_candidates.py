@@ -32,7 +32,7 @@ assert all(p.is_file() for p in locked.values())
 common=("Illustration for an original adult coloring-book love story. One single US-letter portrait page, elegant smooth black hand-inked outlines on pure white, "
 "large clean fully enclosed areas for easy coloring and rhinestone bedazzling, thick smooth bold outer contours and medium-weight interior lines; use big simple petals, broad leaves, generous garment panels, very few hair sections, large separate decorative shapes, intentionally open white spaces; eliminate fine textures, tiny florals, stippling, wrinkles, tiny enclosed compartments, hatching, gray, shadow, wash, dense black fills, "
 "no text, no letters, no captions, no watermark, no panel gutters. Match the clean line weight and large colorable shapes of the locked original drawing 001, with the adult mascot likeness from the other references. Create a distinct new composition, not a copy. "
-"Use actual scene-specific objects, expressive characters and warm gestures, inviting midcentury Mississippi heritage, occasional five-to-seven broad-petaled magnolias, minimal foliage and large four-point sparkles where natural, never a crowded micro-detailed border. Aim for most colorable regions to accept a small craft rhinestone without crossing a line. "
+"Use actual scene-specific objects, expressive characters and warm gestures, inviting midcentury Mississippi heritage, the SIGNATURE DREAMWORKS MAGNOLIA BANNER on every newly generated page: an ornamental oval or arched frame with large broad-petaled magnolia blossoms at the top-left and top-right, a broad open flower at the bottom center, curved leaves along both sides, and a few four-point sparkles, clean sweeping outlines and large gaps. Never use a crowded micro-detailed border. Aim for most colorable regions to accept a small craft rhinestone without crossing a line. "
 "Keep the important figures and objects inside a modest white margin. The illustration is symbolic if the chapter describes a dream. ")
 mascot=("Two recurring adult storybook mascots: Mellow Pixie exactly matches the approved line-art reference with short bob, side-swept bangs, pointed elf ears with hoop earrings, adult eyes and smile, "
 "collared blouse and casual trousers, never a child. Sleepy is the same anthropomorphic leafy flower-bud mascot, scalloped organic bud shape, relaxed half-lidded eyes, broad toothy smile, "
@@ -69,6 +69,8 @@ for c in plan["chapters"]:
     else:
         ref=[locked["004"],locked["006"],locked["001"]]
         prompt=common+mascot+c["scene"]
+    signature=(project/"production"/"signature-style.txt").read_text().strip()
+    prompt=prompt+" "+signature
     started=time.time()
     record={"number":num,"title":c["title"],"status":"rendering"}
     with log.open("a") as f:f.write(json.dumps(record)+"\n")

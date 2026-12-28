@@ -46,8 +46,12 @@ for c in chosen:
     old=prefix+"<em>New illustration pending approval</em><br>"
     webpath=f"love-story/drawings/{slug}.png"
     new=prefix+f'<a href="{webpath}"><img src="{webpath}" width="350" alt="{safe}"></a><br><a href="{webpath}">Open full-size picture</a> · '
-    if old not in root: raise SystemExit("Expected pending gallery cell missing: "+n)
-    root=root.replace(old,new,1)
+    if old in root:
+        root=root.replace(old,new,1)
+    else:
+        pattern=re.escape(prefix)+r'.*?(?=<a href="love-story/[^"]+\.md">Read the little story</a>)'
+        root,matched=re.subn(pattern,lambda _:new,root,count=1,flags=re.S)
+        if matched!=1: raise SystemExit("Expected review gallery cell missing: "+n)
     line=f"| {n} | [{title}]({slug}.md) | Pending approval |"
     idx=idx.replace(line,f"| {n} | [{title}]({slug}.md) | [View full-size](drawings/{slug}.png) |",1)
     section_start=ch.index(f"## {c['date_heading']}")
