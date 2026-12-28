@@ -1,22 +1,20 @@
 # dreamworks
-Dreamworks — Pixie’s Nightly Drawing, an original illustrated coloring-page archive and botanical field guide.
 
-## Dusty & Sleepy — An Enchanted Love Story
+## Mellow Pixie & Sleepy — An Enchanted Love Story
 
-A continuing original storybook by Dusty Lyn Jackson-McLean. Read and color the small moments of a Mississippi love story, from their first online wave to the world they are building together.
+An original illustrated coloring-book collection by **Dusty Lyn Jackson-McLean**, bringing the little moments of a Mississippi love story to paper.
 
-**Volume One — the first 50 coloring sheets.** Each has a short story, with original Drawing 001 preserved exactly. The other drawings feature Mellow Pixie (the bob-haired, pointed-eared Pixie) and Sleepy (the smiling leafy mascot, gloves and sneakers).
+**Volume One: 50 distinct coloring pages + the continuing read-aloud love story.** Drawings 001–050 each contain the two established mascot designs and their own little story beneath the graphic. Black outlines, wide coloring spaces, and US Letter page size.
 
-- [Print the complete Volume One PDF — 50 coloring pages plus the full love story](love-story/Mellow-Pixie-and-Sleepy-Volume-1.pdf)
-- [Read the complete love story](love-story/read-aloud-story.md)
-- [View the 50 drawing files](love-story/drawings/)
-- [Open the chapter and story index](love-story/README.md)
-- [Read the 50 previously written little stories with their illustrations](love-story/chapters.md)
-- [Browser print edition](love-story/print-book.html) (download the repository ZIP and open this file to print locally).
+- [Download or print Volume One (PDF, 50 drawings + 3 story pages)](love-story/Mellow-Pixie-and-Sleepy-Volume-1.pdf)
+- [Read all 50 illustrated chapters](love-story/chapters.md)
+- [Read the continuing love story](love-story/read-aloud-story.md)
+- [Browse the 50 standalone SVG drawings](love-story/drawings/)
+- [Browser print edition](love-story/print-book.html) (download the repository ZIP and open this file locally).
 
-| Drawing | Chapter | Coloring page |
-| --- | --- | --- |
-| 001 | [The Wave Across the Wires](love-story/001-the-wave-across-the-wires.md) | [<img src="love-story/drawings/001-the-wave-across-the-wires.png" alt="The Wave Across the Wires" width="135">](love-story/drawings/001-the-wave-across-the-wires.png) |
+| Drawing | Little story | Artwork |
+|---|---|---|
+| 001 | The Wave Across the Wires | [<img src="love-story/drawings/001-the-wave-across-the-wires.svg" alt="The Wave Across the Wires" width="135">](love-story/drawings/001-the-wave-across-the-wires.svg) |
 | 002 | The Inspector and the Pixie | [<img src="love-story/drawings/002-the-inspector-and-the-pixie.svg" alt="The Inspector and the Pixie" width="135">](love-story/drawings/002-the-inspector-and-the-pixie.svg) |
 | 003 | A Name for the Stranger | [<img src="love-story/drawings/003-a-name-for-the-stranger.svg" alt="A Name for the Stranger" width="135">](love-story/drawings/003-a-name-for-the-stranger.svg) |
 | 004 | The Meeting Beneath the Moon | [<img src="love-story/drawings/004-the-meeting-beneath-the-moon.svg" alt="The Meeting Beneath the Moon" width="135">](love-story/drawings/004-the-meeting-beneath-the-moon.svg) |
@@ -50,21 +48,21 @@ A continuing original storybook by Dusty Lyn Jackson-McLean. Read and color the 
 | 032 | The Roads We Dreamed Of | [<img src="love-story/drawings/032-the-roads-we-dreamed-of.svg" alt="The Roads We Dreamed Of" width="135">](love-story/drawings/032-the-roads-we-dreamed-of.svg) |
 | 033 | A Place Where Others Could Breathe | [<img src="love-story/drawings/033-a-place-where-others-could-breathe.svg" alt="A Place Where Others Could Breathe" width="135">](love-story/drawings/033-a-place-where-others-could-breathe.svg) |
 | 034 | Love Looks Like Showing Up | [<img src="love-story/drawings/034-love-looks-like-showing-up.svg" alt="Love Looks Like Showing Up" width="135">](love-story/drawings/034-love-looks-like-showing-up.svg) |
-| 035 | The Mama Dog’s Dating Career | [<img src="love-story/drawings/035-the-mama-dogs-dating-career.svg" alt="The Mama Dog’s Dating Career" width="135">](love-story/drawings/035-the-mama-dogs-dating-career.svg) |
+| 035 | The Mama Dog’s Dating Career | [<img src="love-story/drawings/035-the-mama-dog-s-dating-career.svg" alt="The Mama Dog’s Dating Career" width="135">](love-story/drawings/035-the-mama-dog-s-dating-career.svg) |
 | 036 | The Two-Person Team | [<img src="love-story/drawings/036-the-two-person-team.svg" alt="The Two-Person Team" width="135">](love-story/drawings/036-the-two-person-team.svg) |
 | 037 | A Fish Worth Keeping Forever | [<img src="love-story/drawings/037-a-fish-worth-keeping-forever.svg" alt="A Fish Worth Keeping Forever" width="135">](love-story/drawings/037-a-fish-worth-keeping-forever.svg) |
 | 038 | A Chance for Someone Else | [<img src="love-story/drawings/038-a-chance-for-someone-else.svg" alt="A Chance for Someone Else" width="135">](love-story/drawings/038-a-chance-for-someone-else.svg) |
-| 039 | Through Hunter’s Lens | [<img src="love-story/drawings/039-through-hunters-lens.svg" alt="Through Hunter’s Lens" width="135">](love-story/drawings/039-through-hunters-lens.svg) |
+| 039 | Through Hunter’s Lens | [<img src="love-story/drawings/039-through-hunter-s-lens.svg" alt="Through Hunter’s Lens" width="135">](love-story/drawings/039-through-hunter-s-lens.svg) |
 | 040 | Pocket Tees for Christmas | [<img src="love-story/drawings/040-pocket-tees-for-christmas.svg" alt="Pocket Tees for Christmas" width="135">](love-story/drawings/040-pocket-tees-for-christmas.svg) |
 | 041 | The Kitchen With the Wooden Cabinets | [<img src="love-story/drawings/041-the-kitchen-with-the-wooden-cabinets.svg" alt="The Kitchen With the Wooden Cabinets" width="135">](love-story/drawings/041-the-kitchen-with-the-wooden-cabinets.svg) |
 | 042 | The Little Christmas Tree by the Door | [<img src="love-story/drawings/042-the-little-christmas-tree-by-the-door.svg" alt="The Little Christmas Tree by the Door" width="135">](love-story/drawings/042-the-little-christmas-tree-by-the-door.svg) |
 | 043 | One Year Since the First Wave | [<img src="love-story/drawings/043-one-year-since-the-first-wave.svg" alt="One Year Since the First Wave" width="135">](love-story/drawings/043-one-year-since-the-first-wave.svg) |
 | 044 | Chipotle Night at Our Little Cabin | [<img src="love-story/drawings/044-chipotle-night-at-our-little-cabin.svg" alt="Chipotle Night at Our Little Cabin" width="135">](love-story/drawings/044-chipotle-night-at-our-little-cabin.svg) |
-| 045 | When Sleepy Learned He Had POTS Too | [<img src="love-story/drawings/045-when-sleepy-learned-he-had-pots-too.svg" alt="When Sleepy Learned He Had POTS Too" width="135">](love-story/drawings/045-when-sleepy-learned-he-had-pots-too.svg) |
+| 045 | Learning to Care for Each Other | [<img src="love-story/drawings/045-learning-to-care-for-each-other.svg" alt="Learning to Care for Each Other" width="135">](love-story/drawings/045-learning-to-care-for-each-other.svg) |
 | 046 | A Safe Place to Land | [<img src="love-story/drawings/046-a-safe-place-to-land.svg" alt="A Safe Place to Land" width="135">](love-story/drawings/046-a-safe-place-to-land.svg) |
 | 047 | Missing You and Making Things | [<img src="love-story/drawings/047-missing-you-and-making-things.svg" alt="Missing You and Making Things" width="135">](love-story/drawings/047-missing-you-and-making-things.svg) |
 | 048 | At the Movies Together | [<img src="love-story/drawings/048-at-the-movies-together.svg" alt="At the Movies Together" width="135">](love-story/drawings/048-at-the-movies-together.svg) |
 | 049 | Smiles Under the Lights | [<img src="love-story/drawings/049-smiles-under-the-lights.svg" alt="Smiles Under the Lights" width="135">](love-story/drawings/049-smiles-under-the-lights.svg) |
 | 050 | Ohhhh My Baby | [<img src="love-story/drawings/050-ohhhh-my-baby.svg" alt="Ohhhh My Baby" width="135">](love-story/drawings/050-ohhhh-my-baby.svg) |
 
-More chapters will follow, based on real memories and clearly identified dream-world scenes.
+The art consists of simplified original vector interpretations based on the supplied character references; the source image files themselves are not republished. Storybook settings and poses are symbolic, and dreamed projects are not presented as completed events. The original historical Drawing 001 is [archived here](love-story/archive/001-the-wave-across-the-wires-original.png).

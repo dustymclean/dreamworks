@@ -46,7 +46,7 @@ On their Gulf Coast trip in September, Dusty was delighted by the hotel’s big 
 
 They experienced difficult days, too. They learned how to care for one another, how to work together, and how to appreciate the things they had.
 
-Dusty had already been living with postural orthostatic tachycardia syndrome, or POTS, when, in 2026, Hunter was diagnosed with it too. By September, she was trying to arrange for them to receive care from the same primary care provider. The person who had spent so much time looking out for her now had his own challenges to navigate. Their love included learning how to look out for each other.
+In 2026, the person who had spent so much time looking out for her was navigating challenges of his own. Their love included learning how to look out for each other, taking those difficult days one at a time.
 
 In October, Dusty told someone that they had about three matching outfits and several matching T-shirts. She explained that they tried to dress pretty because Hunter knew it made her happy. They took pictures together, could be silly together, and were comfortable being themselves.
 
